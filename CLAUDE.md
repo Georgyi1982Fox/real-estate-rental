@@ -25,6 +25,8 @@ Bina.ai — Telegram-бот и Telegram Mini App для аренды жилья 
   Обновить всё после мержа: `.\update-bina.bat` (или `git pull` + `docker compose up -d --build`).
   Если включено автообновление (`auto-update-on.bat`, TASK-125) — компьютер обновляется сам
   в течение 10 минут после мержа; журнал — `auto-update.log`.
+  Автозапуск при входе в Windows — `autostart-on.bat` (TASK-126). Приложение «не открывается»,
+  туннели отвечают 502 / 1033 — обычно не запущен Docker: `.\start-bina.bat`.
 - Никогда не проси и не повторяй секреты: BOT_TOKEN, LLM_API_KEY, POSTGRES_PASSWORD и т. п.
   («сюда его не присылайте»). Telegram ID — не секрет.
 - Сначала делай, потом кратко отчитывайся: что сделано, как проверить, что дальше.
